@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div id="menu"></div>
+
+
+
+    <!-- CUERPO -->
+    <main class="contenido">
+        <section class="hero">
+            <h1>PROGRAMAS DE ESTUDIO</h1>
+            <p>En el IESTP Pascual Saco y Oliveros, te ofrecemos la formación técnica que necesitas para destacar en el mercado laboral con nuestras carreras de alta demanda:</p>
+            
+        </section>
+
+        <section class="seccion">
+            <h2>CONTABILIDAD</h2>
+            <p>
+                El egresado del Programa de estudios de Contabilidad es capaz de:
+            </p>
+            <P>Brindar apoyo operativo y auxiliar en las actividades de procesos contables, en función a la no normativa vigente y a los objetivos de la empresa</P>
+            <div class="col imagen">
+            <img src="imagenes/conta_2.PNG">
+        </div>
+        </section>
+
+         <section class="seccion">
+            <h2>ADMINISTRACIÓN DE EMPRESAS</h2>
+            <p>
+                El egresado del Programa de estudios de Administración de Empresas es capaz de:
+            </p>
+            <P>Asistir en el intercambio de información, documentación y coordinación de actividades de las distintas áreas de la empresa, en función a sus políticas y normativa vigente</P>
+            <div class="col imagen">
+            <img src="imagenes/adm_2.PNG">
+        </div>
+            
+        </section>
+
+        <section class="seccion">
+            <h2>PRODUCCIÓN AGROPECUARIA</h2>
+            <p>
+                El egresado del Programa de estudios de Producción Agropecuaria es capaz de:
+            </p>
+            <P>Gestionar procesos de producción agrícola, de acuerdo con los requerimientos del mercado</P>
+            <div class="col imagen">
+            <img src="imagenes/agro_2.PNG">
+        </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 - Todos los derechos reservados</p>
+    </footer>
+    <script>
+fetch("menu.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("menu").innerHTML = data;
+  });
+</script>
+
+</body>
+</html>

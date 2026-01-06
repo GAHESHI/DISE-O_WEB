@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div id="menu"></div>
+
+
+
+    <!-- CUERPO -->
+    <main class="contenido">
+    <section class="dos-columnas">
+        
+        <div class="col imagen">
+            <img src="imagenes/plana_docente.png">
+        </div>
+        
+        <div class="col texto">
+            <h1>Reseña Histórica</h1>
+            <p>Fue creado por R.M. N° 428-89-ED del 3 de julio de 1989, como Instituto Superior Tecnológico Estatal “Zoila Victoria de la Torre y Urraca de Cárdenas Carrillo”, por R.D. N° 0282-97-ED de fecha 5 de mayo de 1997, cambio de denominación a Instituto Superior Tecnológico Público “Pascual Saco y Oliveros”, Revalidado por R.D. N° 231-2005-ED, del 6 de octubre de 2005, por Resolución Directoral N° 0164-2010-ED, se autoriza al Instituto a iniciar el nuevo diseño Curricular Básico de Educación Superior Tecnológico en el año 2010, en las Carreras Profesionales de Producción Agropecuaria en turno diurno; Contabilidad y Administración de empresas en turno nocturno Mediante Resolución N° 030-2003/SBN-GO-JAD, de fecha 21 de marzo de 2003, Resolución N° 037-2004/SBN-GO-JAD, de fecha 28 de mayo de 2004, la Superintendencia de Bienes Nacionales, transfiere al Ministerio de Educación el área de 919.30 m2 del local de la calle Dos de Mayo N° 548, en donde actualmente viene funcionando el Instituto Superior Tecnológico Público “Pascual Saco y Oliveros”.</p>
+            
+            <p>Por acuerdo de Concejo N° 060/200-MPL de fecha 19 de julio del 2000, la Municipalidad Provincial de Lambayeque, representado por su alcalde Ricardo Velezmoro Ruiz, dona al Instituto Superior Tecnológico “Pascual Saco y Oliveros” un terreno 1,507.00 m2, ubicado en la manzana “D” de la Urbanización “Castilla de Oro”, para la construcción del nuevo local del instituto en la cual se ha construido parte del cerco perimétrico.</p>
+
+            <p>El director general es el Ingeniero Hidelbrando Henry Farroñay Molina, en calidad de Titular desde el 01 de marzo de 1999</p>
+            
+
+        </div>
+    </section>
+
+    <section class="seccion">
+        <h2>ENFOQUE PEDAGÓGICO</h2>
+        <p>
+            El enfoque pedagógico se fundamenta en un modelo constructivo que ubica al estudiante como protagonista del proceso de enseñanza aprendizaje facilitando el logro de las competencias especificas y para la empleabilidad y le permita enfrentarse a las exigencias actuales del mercado laboral. Dicho enfoque coadyuva en el desarrollo de habilidades para la resolución de problemas, toma de decisiones, el trabajo en equipo, la autonomía, la capacidad de contribuir conocimientos y habilidades que contribuyen en el desempeño efectivo del estudiante en sus diferentes entornos como el laboral, social, cultural y personal.
+            Así mismo el enfoque pedagógico integra aspectos curriculares basados en competencias y en resultados de aprendizaje, así como el desarrollo de metodologías activas, entornos flexibles de aprendizaje, uso de recursos tecnológicos como herramientas de apoyo para el proceso de enseñanza aprendizaje. El acompañamiento docente es clave para guiar al estudiante en el logro de las competencias vinculadas al programa de estudios, así también permite la evaluación del logro de la competencia.
+            De acuerdo con el enfoque pedagógico descrito, nuestra institución define el Modelo Formativo centrado en la institución educativa, teniendo las siguientes características
+        </p>
+    </section>
+</main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 - Todos los derechos reservados</p>
+    </footer>
+    <script>
+fetch("menu.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("menu").innerHTML = data;
+  });
+</script>
+
+</body>
+</html>

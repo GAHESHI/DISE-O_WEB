@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div id="menu"></div>
+
+
+
+    <!-- CUERPO -->
+    <main class="contenido">
+        <section class="hero">
+            <h1>SIGUE NUESTRAS REDES SOCIALES</h1>
+            <p>Síguenos en nuestra página oficial de <a href="https://www.facebook.com/profile.php?id=61577918366581" target="_blank">Facebook</a></p>
+            
+        </section>
+
+        <section class="seccion">
+            <h2>FACEBOOK OFICIAL</h2>
+            <div class="col imagen">
+            <img src="imagenes/facebook.PNG">
+        </div>
+
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 - Todos los derechos reservados</p>
+    </footer>
+    <script>
+fetch("menu.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("menu").innerHTML = data;
+  });
+</script>
+
+</body>
+</html>

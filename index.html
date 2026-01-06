@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+      
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mi Página Web</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ <div id="menu"></div>
+ <!-- SLIDER -->
+<section class="slider">
+    <div class="slider-container">
+        <div class="slide active">
+            <img src="imagenes/inicio1.png" alt="">
+            <div class="caption">
+                <h2>Título 1</h2>
+                <p>Descripción del slider</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="imagenes/inicio2.png" alt="">
+            <div class="caption">
+                <h2>Título 2</h2>
+                <p>Otro mensaje aquí</p>
+            </div>
+        </div>
+
+        <div class="slide">
+            <img src="imagenes/incio3.png" alt="">
+            <div class="caption">
+                <h2>Título 3</h2>
+                <p>Texto promocional</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- CONTROLES -->
+    <button class="prev">&#10094;</button>
+    <button class="next">&#10095;</button>
+</section>
+
+
+
+    <!-- CUERPO -->
+    <main class="contenido">
+<section class="dos-columnas">
+    <div class="col imagen">
+        <img src="imagenes/logo_pascual.png" >
+    </div>
+
+    <div class="col texto">
+        <h2>Misión y Visión</h2>
+        <p>
+            Somos una Institución de Educación Superior que forma Profesionales Técnicos en el campo de la tecnología, impulsando el desarrollo individual, social inclusivo y un adecuado desenvolvimiento en el entorno laboral, regional y nacional; con el  propósito de contribuir al desarrollo económico del país, mediante la productividad sostenible y competitiva, brindando una oferta formativa de  calidad, respondiendo a los requerimientos del  sector productivo, promoviendo el emprendimiento, la innovación tecnológica y  equilibrio entre la oferta y la demanda laboral, para lo cual contamos con personal directivo, jerárquico, docente y administrativo calificado, actualizado e identificado con la labor institucional.
+        </p>
+      
+        <button onclick="window.location.href='nosotros.html'">Leer más</button>
+    </div>
+</section>
+
+<section class="galeria">
+    <h2 class="titulo-seccion">Nuestros Programas</h2>
+
+    <div class="galeria-grid">
+        <div class="card">
+            <a href="adm.html"><img src="imagenes/adm_inicio.png"></a>
+        </div>
+
+        <div class="card">
+             <a href="conta.html"><img src="imagenes/conta_inicio.png"></a>
+        </div>
+
+        <div class="card">
+            <a href="conta.html"><img src="imagenes/agro_inicio.png"></a>
+        </div>
+    </div>
+</section>
+
+        
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>© 2025 - Todos los derechos reservados</p>
+    </footer>
+    <script>
+fetch("menu.html")
+  .then(response => response.text())
+  .then(data => {
+    document.getElementById("menu").innerHTML = data;
+  });
+</script>
+<script src="slider.js">
+
+</script>
+</body>
+</html>
